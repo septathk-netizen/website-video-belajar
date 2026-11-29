@@ -1,0 +1,39 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.star,
+.half,
+.empty {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+}
+
+.star {
+  background-image: url("/images/star.svg");
+}
+
+.empty {
+  background-image: url("/images/star-muted.svg");
+}
+
+.half {
+  background-image: url("/images/star-half.svg");
+}
+
+.value {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--color-muted);
+  text-decoration: underline;
+}

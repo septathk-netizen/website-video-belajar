@@ -1,0 +1,223 @@
+/* Frame Figma 411:15673: x=120 y=64, 1200x400, radius 10, padding 82/140/64. */
+.heroWrap {
+  padding: 64px var(--page-padding) 0;
+}
+
+.hero {
+  position: relative;
+  height: 400px;
+  box-sizing: border-box;
+  padding: 82px 140px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--color-overlay);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  color: #fff;
+}
+
+.heroText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.heroContent h1 {
+  width: 100%;
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.heroContent p {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: #fff;
+  margin: 0;
+}
+
+.catalogWrap {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.ctaWrap {
+  padding-bottom: 64px;
+}
+
+/* Frame Figma 410:21560: x=120 y=2117, 1200x400, radius 4, shadow biru. */
+.cta {
+  position: relative;
+  height: 400px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  box-shadow: 0 12px 45px -10px rgba(0, 59, 222, 0.2);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ctaImage,
+.ctaImageSecondary {
+  object-fit: cover;
+}
+
+.ctaOverlay {
+  position: absolute;
+  inset: 0;
+  background: var(--color-overlay);
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 1;
+  width: 525px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  color: #fff;
+}
+
+.newsletter {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.ctaEyebrow {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: #c1c2c4;
+  text-align: center;
+  margin: 0;
+}
+
+.ctaDesc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.ctaContent h2 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #fff;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.ctaSubtitle {
+  width: 525px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: #f4f5fa;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .heroWrap {
+    padding-top: 40px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 360px;
+    padding: 64px 20px 48px;
+  }
+
+  .heroContent {
+    gap: 20px;
+  }
+
+  .heroText {
+    gap: 10px;
+  }
+
+  .heroContent h1 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .heroContent p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .catalogWrap {
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+
+  .ctaWrap {
+    padding-bottom: 48px;
+  }
+
+  .cta {
+    height: auto;
+    min-height: 400px;
+    padding: 64px 20px;
+  }
+
+  .ctaContent {
+    width: 100%;
+    gap: 32px;
+  }
+
+  .ctaEyebrow {
+    font-size: 16px;
+  }
+
+  .ctaContent h2 {
+    font-size: 24px;
+    white-space: normal;
+  }
+
+  .ctaSubtitle {
+    width: 100%;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,184 @@
+/* Frame Figma 411:16926: x=0 y=2661, 1440x427, padding 60/120, gap 20. */
+.footer {
+  background: #fff;
+  border-top: 1px solid var(--color-border);
+  padding: 60px var(--page-padding);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.inner {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  align-self: stretch;
+}
+
+.logo {
+  position: relative;
+  width: 204px;
+  height: 56px;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.logoImage {
+  position: absolute;
+  left: calc(50% - 0.48px);
+  top: calc(50% + 0.04px);
+  transform: translate(-50%, -50%);
+  width: 193.03px;
+  height: 30.08px;
+  max-width: none;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: var(--color-text);
+}
+
+.contact p {
+  width: 352px;
+  margin: 0;
+}
+
+.tagline {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.columns {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.columnTitle {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.columnList {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+.dividerWrap {
+  width: 100%;
+  padding-top: 32px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.copyright {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.socials {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.social {
+  width: 35px;
+  height: 35px;
+  max-width: none;
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding: 40px var(--page-padding);
+    gap: 32px;
+  }
+
+  .inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .contact p {
+    width: 100%;
+  }
+
+  .columns {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    white-space: normal;
+  }
+
+  .column {
+    width: 100%;
+  }
+
+  .dividerWrap {
+    padding-top: 0;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .copyright {
+    white-space: normal;
+  }
+}

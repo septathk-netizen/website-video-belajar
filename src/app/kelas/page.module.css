@@ -1,0 +1,44 @@
+.page {
+  padding-block: 48px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.head h1 {
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sub {
+  font-size: 16px;
+  color: var(--color-muted);
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding-block: 32px 48px;
+    gap: 32px;
+  }
+
+  .head h1 {
+    font-size: 28px;
+  }
+}

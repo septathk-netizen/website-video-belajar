@@ -1,0 +1,761 @@
+/* Geometri mengikuti frame Figma "3.2 Kelas" desktop 441:20765 dan mobile 480:19805. */
+
+.page {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.sidebar {
+  width: 292px;
+}
+
+.intro h1 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--color-text);
+}
+
+.intro p {
+  margin: 10px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+  color: var(--color-muted);
+}
+
+.sideNav {
+  box-sizing: border-box;
+  width: 292px;
+  height: 211px;
+  margin-top: 24px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+.navItem {
+  box-sizing: border-box;
+  height: 49px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 6px;
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 25px;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+}
+
+.navItem:hover {
+  background: rgba(246, 73, 32, 0.06);
+}
+
+.navItemActive,
+.navItemActive:hover {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.panel {
+  min-width: 0;
+  display: flow-root;
+}
+
+.toolbar {
+  box-sizing: border-box;
+  height: 52px;
+  margin: 20px 20px 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+}
+
+.tabsDesktop {
+  display: flex;
+}
+
+.tabsMobile {
+  display: none;
+}
+
+.tab {
+  position: relative;
+  box-sizing: border-box;
+  height: 46px;
+  padding: 0 18px;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--color-text);
+}
+
+.tabActive,
+.tabActive:hover {
+  color: var(--color-accent);
+}
+
+.tabActive::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  bottom: 0;
+  width: 52px;
+  height: 6px;
+  border-radius: 10px;
+  background: var(--color-accent);
+}
+
+.tabsDesktop .tab:nth-child(1) {
+  width: 134px;
+}
+.tabsDesktop .tab:nth-child(2) {
+  width: 160px;
+}
+.tabsDesktop .tab:nth-child(3) {
+  width: 91px;
+}
+
+.select {
+  box-sizing: border-box;
+  width: 220px;
+  height: 48px;
+  padding: 0 36px 0 16px;
+  appearance: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23333333' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cards {
+  margin: 32px 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.card {
+  box-sizing: border-box;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+.cardHeader {
+  box-sizing: border-box;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.headerFull {
+  height: 61px;
+}
+
+.headerPartial {
+  height: 61px;
+}
+
+.progressText {
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+}
+
+.progressTextMobile {
+  display: none;
+}
+
+.chip {
+  box-sizing: border-box;
+  height: 30px;
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.chip73 {
+  width: 73px;
+}
+
+.chip141 {
+  width: 141px;
+}
+
+.chipSuccess {
+  background: rgba(62, 207, 76, 0.15);
+  color: #1a8f2c;
+}
+
+.chipPending {
+  background: rgba(246, 73, 32, 0.12);
+  color: var(--color-accent);
+}
+
+.cardBody {
+  box-sizing: border-box;
+  height: 212px;
+  padding: 20px;
+  display: flex;
+  gap: 36px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.thumb {
+  position: relative;
+  width: 172px;
+  height: 172px;
+  flex: 0 0 172px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #eee;
+}
+
+.thumbImage {
+  object-fit: cover;
+}
+
+.courseInfo {
+  flex: 1 1 584px;
+  min-width: 0;
+}
+
+.courseTitle {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.courseDescription {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.instructor {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.instructorAvatar {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.instructorImage {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.instructorText {
+  min-width: 0;
+}
+
+.instructorName {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+}
+
+.instructorRole {
+  margin: 0;
+  display: flex;
+  gap: 4px;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+}
+
+.roleDivider {
+  margin-left: 4px;
+}
+
+.meta {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.metaIcon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.cardFooter {
+  box-sizing: border-box;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.footerFull {
+  height: 73px;
+}
+
+.footerPartial {
+  height: 73px;
+}
+
+.progressGroup {
+  display: flex;
+  align-items: center;
+}
+
+.progressTitle {
+  display: flex;
+  align-items: center;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.titleFull {
+  width: 150px;
+}
+
+.titlePartial {
+  width: 141px;
+}
+
+.progressValue {
+  margin-left: 4px;
+}
+
+.progressTrack {
+  width: 210px;
+  height: 4px;
+  flex: 0 0 auto;
+  margin-left: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-border);
+}
+
+.trackLong {
+  width: 360px;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-success);
+}
+
+.actions {
+  margin-left: auto;
+  display: flex;
+  gap: 16px;
+}
+
+.button {
+  box-sizing: border-box;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.buttonPrimary {
+  border: 1px solid var(--color-success);
+  background: var(--color-success);
+  color: #fff;
+}
+
+.buttonSecondary {
+  border: 1px solid var(--color-accent);
+  background: transparent;
+  color: var(--color-accent);
+}
+
+.button180 {
+  width: 180px;
+}
+
+.button188 {
+  width: 188px;
+}
+
+.button243 {
+  width: 243px;
+}
+
+.pagination {
+  width: 362px;
+  height: 40px;
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+}
+
+.pageButton {
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.pageButton:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.pageActive,
+.pageActive:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .sidebar {
+    width: 320px;
+  }
+
+  .sideNav {
+    width: 320px;
+    height: 203px;
+    padding: 20px;
+  }
+
+  .panel {
+    margin-top: 24px;
+    padding-top: 5px;
+    padding-bottom: 20px;
+  }
+
+  .toolbar {
+    height: 122px;
+    margin-top: 14px;
+    display: block;
+  }
+
+  .tabsDesktop {
+    display: none;
+  }
+
+  .tabsMobile {
+    display: flex;
+    width: 280px;
+    height: 44px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tabsMobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tabsMobile .tab {
+    flex: 0 0 auto;
+    height: 44px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .tabsMobile .tab:nth-child(1) {
+    width: 122px;
+  }
+  .tabsMobile .tab:nth-child(2) {
+    width: 145px;
+  }
+  .tabsMobile .tab:nth-child(3) {
+    width: 84px;
+  }
+  .tabsMobile .tab:nth-child(4) {
+    width: 189px;
+  }
+  .tabsMobile .tab:nth-child(5) {
+    width: 81px;
+  }
+
+  .tabsMobile .tabActive::after {
+    left: 12px;
+    width: 52px;
+    height: 6px;
+  }
+
+  .select {
+    width: 280px;
+    height: 48px;
+    margin-top: 30px;
+    font-size: 14px;
+  }
+
+  .cards {
+    margin-top: 24px;
+    gap: 24px;
+  }
+
+  .card {
+    width: 280px;
+  }
+
+  .cardHeader {
+    padding: 12px 18px;
+  }
+
+  .headerFull {
+    height: 51px;
+  }
+
+  .headerPartial {
+    height: 48px;
+  }
+
+  .progressTextDesktop {
+    display: none;
+  }
+
+  .progressTextMobile {
+    display: block;
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  .chip {
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .chip73 {
+    width: 67px;
+  }
+
+  .chip141 {
+    width: 110px;
+  }
+
+  .cardBody {
+    height: 319px;
+    padding: 12px 18px;
+    display: block;
+  }
+
+  .thumb {
+    width: 244px;
+    height: 172px;
+    flex-basis: 172px;
+  }
+
+  .courseInfo {
+    margin-top: 12px;
+    width: 194px;
+  }
+
+  .courseTitle {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .courseDescription {
+    display: none;
+  }
+
+  .instructor {
+    margin-top: 6px;
+    gap: 8px;
+  }
+
+  .instructorAvatar,
+  .instructorImage {
+    width: 36px;
+    height: 36px;
+  }
+
+  .instructorName {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .instructorRole {
+    font-size: 12px;
+    line-height: 17px;
+  }
+
+  .meta {
+    margin-top: 8px;
+    gap: 16px;
+  }
+
+  .metaItem {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .metaIcon {
+    width: 20px;
+    height: 20px;
+    flex-basis: 20px;
+  }
+
+  .cardFooter {
+    padding: 12px 18px;
+    display: block;
+  }
+
+  .footerFull {
+    height: 139px;
+  }
+
+  .footerPartial {
+    height: 89px;
+  }
+
+  .progressTitle {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .titleFull {
+    width: 132px;
+  }
+
+  .titlePartial {
+    width: 124px;
+  }
+
+  .progressTrack {
+    width: 100px;
+    margin-left: 12px;
+  }
+
+  .trackLong {
+    width: 108px;
+  }
+
+  .actions {
+    margin-top: 12px;
+    margin-left: 0;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .button {
+    width: 244px;
+    height: 34px;
+    font-size: 14px;
+  }
+
+  .button180,
+  .button188,
+  .button243 {
+    width: 244px;
+  }
+
+  .pagination {
+    width: 280px;
+    gap: 0;
+    margin-left: 0;
+  }
+
+  .extraPage {
+    display: none;
+  }
+}

@@ -1,0 +1,32 @@
+:root {
+  --color-bg: #fffdf3;
+  --color-surface: #ffffff;
+  --color-text: #222325;
+  --color-muted: rgba(51, 51, 51, 0.68);
+  --color-border: rgba(58, 53, 65, 0.12);
+  --color-accent: #f64920;
+  --color-success: #3ecf4c;
+  --color-newsletter: #ffbd3a;
+  --color-star: #fce91b;
+  --color-overlay: rgba(0, 0, 0, 0.8);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+
+  --font-heading: "Poppins", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+
+  --container: 1200px;
+  --page-padding: 120px;
+  --section-gap: 64px;
+  --card-gap: 24px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-padding: 20px;
+    --section-gap: 40px;
+    --card-gap: 16px;
+  }
+}
